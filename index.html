@@ -1,87 +1,111 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Кофейня и цех свежей обжарки: зерно спешиалти, альтернативное заваривание, подбор сортов для дома и дегустации.">
-  <meta name="keywords" content="кофейня, свежая обжарка кофе, спешиалти кофе, купить кофе в зернах, альтернативное заваривание, кофейня рядом">
-  <title>Roast &amp; Cup — Кофейня и свежая обжарка</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coffee Time — кофейня в центре Минска</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="top-header">
-    <div class="container header-box">
-      <div class="header-text">
-        <h1 class="brand-name">Roast &amp; Cup</h1>
-        <p class="brand-desc">Кофейня и обжарочный цех с ручным завариванием каждый день</p>
+
+  <!-- Верхний блок (Hero) -->
+  <header class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1>Свежий кофе и авторские завтраки каждый день</h1>
+        <p>
+          Обжариваем спешелти-зерно каждую неделю, готовим классический эспрессо,
+          альтернативный фильтр-кофе и свежую ремесленную выпечку с 8:00 до 22:00.
+          Заходите поработать в тишине или возьмите любимый напиток с собой.
+        </p>
       </div>
-      <a href="#top" class="green-square" aria-label="На главную">
-        <img src="images/coffee.jpg" alt="Roast &amp; Cup">
-      </a>
+
+      <div class="hero-media">
+        <img src="images/coffee.jpg" alt="Чашки свежего кофе на мраморном столике" />
+      </div>
     </div>
   </header>
 
-  <nav class="yellow-bar" aria-label="Навигация по разделам">
-    <div class="container yellow-bar-inner">
-      <a href="#catalog"><i class="fa-solid fa-seedling"></i> Сорта кофе</a>
-      <a href="#brewing"><i class="fa-solid fa-fire-flame-curved"></i> Обжарка и заваривание</a>
+  <!-- Жёлтая полоса посередине: два коротких пункта по макету -->
+  <section class="strip">
+    <div class="container strip-inner">
+      <a href="#menu" class="strip-link">Меню и завтраки</a>
+      <a href="#contacts" class="strip-link">Адрес и время работы</a>
     </div>
-  </nav>
+  </section>
 
-  <main id="top">
-    <div id="catalog" class="catalog-section">
-      <div class="container">
-        <div class="cards-2x2">
-          <article class="slot-card">
-            <h2 class="slot-heading">Эфиопия Иргачефф</h2>
-            <div class="pink-box">
-              <i class="fa-solid fa-leaf"></i>
-              <span>Бергамот, персик, фильтр-кофе</span>
-            </div>
-          </article>
+  <!-- Основной блок: сетка 2x2 строго по макету Варианта 22 -->
+  <main id="menu" class="features">
+    <div class="container">
+      <div class="cards-grid">
 
-          <article class="slot-card">
-            <h2 class="slot-heading">Колумбия Уила</h2>
-            <div class="pink-box">
-              <i class="fa-solid fa-mug-saucer"></i>
-              <span>Карамель, красное яблоко, эспрессо</span>
-            </div>
-          </article>
+        <!-- Карточка 1 -->
+        <article class="card-item">
+          <h3>Авторский и классический кофе</h3>
+          <div class="card-box">
+            <p>
+              Готовим на зерне 100% арабики свежей обжарки из Эфиопии и Бразилии:
+              насыщенный эспрессо, нежный капучино, флэт уайт, раф с натуральной
+              ванилью и сезонный матча-латте на классическом или растительном молоке.
+            </p>
+            <div class="card-meta">Эспрессо · Капучино · Матча-латте · Фильтр</div>
+          </div>
+        </article>
 
-          <article class="slot-card">
-            <h2 class="slot-heading">Бразилия Серрадо</h2>
-            <div class="pink-box">
-              <i class="fa-solid fa-cookie"></i>
-              <span>Фундук, тёмный шоколад, капучино</span>
-            </div>
-          </article>
+        <!-- Карточка 2 -->
+        <article class="card-item">
+          <h3>Свежая выпечка и десерты</h3>
+          <div class="card-box">
+            <p>
+              Собственный кондитерский цех запускается в 6 утра: хрустящие французские
+              круассаны на сливочном масле, воздушные заварные эклеры, баскский
+              чизкейк с солёной карамелью и морковный торт с грецким орехом.
+            </p>
+            <div class="card-meta">Круассаны · Чизкейк · Эклеры · Тарты</div>
+          </div>
+        </article>
 
-          <article class="slot-card">
-            <h2 class="slot-heading">Домашний сет</h2>
-            <div class="pink-box">
-              <i class="fa-solid fa-box-open"></i>
-              <span>Три сорта по 200 г + рецепт помола</span>
-            </div>
-          </article>
-        </div>
+        <!-- Карточка 3 -->
+        <article class="card-item">
+          <h3>Сытные завтраки весь день</h3>
+          <div class="card-box">
+            <p>
+              Подаём завтраки без привязки ко времени: румяные фермерские сырники
+              со сметаной и ягодным конфитюром, овсяная каша на кокосовом молоке,
+              бриошь с лососем и яйцом пашот, а также хрустящие тосты с авокадо.
+            </p>
+            <div class="card-meta">Сырники · Бриошь с лососем · Каши · Тосты</div>
+          </div>
+        </article>
+
+        <!-- Карточка 4 -->
+        <article class="card-item">
+          <h3>Уютная атмосфера для работы</h3>
+          <div class="card-box">
+            <p>
+              Просторный зал с панорамными окнами, летняя терраса в центре города,
+              высокоскоростной бесплатный Wi-Fi, розетки у каждого мраморного столика
+              и спокойный фоновый джаз для комфортной учёбы или встреч с друзьями.
+            </p>
+            <div class="card-meta">Wi-Fi 300 Мбит/с · Розетки · Летняя терраса</div>
+          </div>
+        </article>
+
       </div>
     </div>
   </main>
 
-  <footer id="brewing" class="yellow-footer">
-    <div class="container footer-box">
-      <div class="social-circles">
-        <a href="#" aria-label="Сообщество"><i class="fa-brands fa-vk"></i></a>
-        <a href="#" aria-label="Мессенджер"><i class="fa-brands fa-telegram"></i></a>
-        <a href="mailto:hello@roastandcup.example" aria-label="Электронная почта"><i class="fa-regular fa-envelope"></i></a>
+  <!-- Жёлтый подвал внизу: 3 кружка сверху, текст снизу по центру -->
+  <footer id="contacts" class="site-footer">
+    <div class="container footer-inner">
+      <div class="socials">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Telegram">TG</a>
+        <a href="#" aria-label="TikTok">TT</a>
       </div>
-      <p class="footer-note">Roast &amp; Cup · ул. Центральная, 18 · Обжарка каждую среду</p>
+      <p class="copyright">Coffee Time · г. Минск, пр-т Независимости · Ежедневно 8:00–22:00</p>
     </div>
   </footer>
+
 </body>
 </html>
